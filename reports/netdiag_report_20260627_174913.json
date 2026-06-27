@@ -1,0 +1,175 @@
+{
+  "latency": {
+    "host": "google.com",
+    "count": 10,
+    "lost": 0,
+    "loss_pct": 0.0,
+    "samples_ms": [
+      80.88,
+      160.55,
+      47.85,
+      58.74,
+      66.0,
+      43.35,
+      51.58,
+      54.24,
+      38.87,
+      39.41
+    ],
+    "min_ms": 38.87,
+    "max_ms": 160.55,
+    "avg_ms": 64.15,
+    "jitter_ms": 121.68
+  },
+  "traceroute": {
+    "host": "google.com",
+    "hops": [
+      {
+        "hop": 1,
+        "ip": "192.168.1.200",
+        "latency": "1.00 ms"
+      },
+      {
+        "hop": 2,
+        "ip": "172.16.96.1",
+        "latency": "3.00 ms"
+      },
+      {
+        "hop": 3,
+        "ip": "*",
+        "latency": "*"
+      },
+      {
+        "hop": 4,
+        "ip": "103.193.199.102",
+        "latency": "4.00 ms"
+      },
+      {
+        "hop": 5,
+        "ip": "103.193.199.185",
+        "latency": "48.00 ms"
+      },
+      {
+        "hop": 6,
+        "ip": "142.250.168.72",
+        "latency": "4.00 ms"
+      },
+      {
+        "hop": 7,
+        "ip": "142.251.66.169",
+        "latency": "4.00 ms"
+      },
+      {
+        "hop": 8,
+        "ip": "142.251.52.211",
+        "latency": "4.00 ms"
+      },
+      {
+        "hop": 9,
+        "ip": "142.250.182.110",
+        "latency": "4.00 ms"
+      }
+    ]
+  },
+  "dns": {
+    "query": "google.com",
+    "forward": [
+      "142.250.182.110"
+    ],
+    "reverse": {
+      "142.250.182.110": "tzdelb-bk-in-f14.1e100.net"
+    },
+    "errors": []
+  },
+  "ports": {
+    "host": "google.com",
+    "results": [
+      {
+        "port": 21,
+        "service": "FTP",
+        "state": "closed"
+      },
+      {
+        "port": 22,
+        "service": "SSH",
+        "state": "closed"
+      },
+      {
+        "port": 23,
+        "service": "Telnet",
+        "state": "closed"
+      },
+      {
+        "port": 25,
+        "service": "SMTP",
+        "state": "closed"
+      },
+      {
+        "port": 53,
+        "service": "DNS",
+        "state": "closed"
+      },
+      {
+        "port": 80,
+        "service": "HTTP",
+        "state": "open"
+      },
+      {
+        "port": 110,
+        "service": "POP3",
+        "state": "closed"
+      },
+      {
+        "port": 143,
+        "service": "IMAP",
+        "state": "closed"
+      },
+      {
+        "port": 443,
+        "service": "HTTPS",
+        "state": "open"
+      },
+      {
+        "port": 445,
+        "service": "SMB",
+        "state": "closed"
+      },
+      {
+        "port": 3306,
+        "service": "MySQL",
+        "state": "closed"
+      },
+      {
+        "port": 3389,
+        "service": "RDP",
+        "state": "closed"
+      },
+      {
+        "port": 5432,
+        "service": "PostgreSQL",
+        "state": "closed"
+      },
+      {
+        "port": 6379,
+        "service": "Redis",
+        "state": "closed"
+      },
+      {
+        "port": 8080,
+        "service": "HTTP-Alt",
+        "state": "closed"
+      },
+      {
+        "port": 8443,
+        "service": "HTTPS-Alt",
+        "state": "closed"
+      },
+      {
+        "port": 27017,
+        "service": "MongoDB",
+        "state": "closed"
+      }
+    ]
+  },
+  "generated_at": "2026-06-27T17:49:13.544384"
+}

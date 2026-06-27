@@ -1,0 +1,10 @@
+# NetDiag uses only Python standard library modules.
+# No external packages required.
+#
+# Standard library used:
+#   argparse, ipaddress, json, logging, os, platform,
+#   socket, subprocess, sys, threading, time,
+#   concurrent.futures, datetime
+#
+# Optional (for advanced packet crafting — not required to run):
+#   scapy >= 2.5.0
